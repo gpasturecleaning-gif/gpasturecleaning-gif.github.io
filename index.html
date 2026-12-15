@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GPasture Cleaning</title>
-<style>body{font-family:Arial;margin:0;background:#f4fbf4;color:#123}header{background:#178a3c;color:#fff;padding:28px 18px;text-align:center}main{max-width:520px;margin:auto;padding:18px}.card{background:#fff;padding:18px;border-radius:14px;box-shadow:0 2px 10px #0002;margin-bottom:16px}label{font-weight:bold;display:block;margin-top:14px}input,select,textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #bbb;border-radius:8px;box-sizing:border-box;font-size:16px}button{width:100%;padding:15px;margin-top:18px;background:#178a3c;color:#fff;border:0;border-radius:10px;font-size:18px;font-weight:bold}#price{font-size:24px;font-weight:bold;color:#178a3c;margin-top:16px}li{margin:8px 0}</style></head>
-<body><header><h1>GPasture Cleaning</h1><p>Clean homes, offices and yards in Port Moresby</p></header>
+<title>Green Pasture Cleaning Services</title>
+<style>body{font-family:Arial;margin:0;background:#f4fbf4;color:#123}header{background:#178a3c;color:#fff;padding:28px 18px;text-align:center}main{max-width:520px;margin:auto;padding:18px}.card{background:#fff;padding:18px;border-radius:14px;box-shadow:0 2px 10px #0002;margin-bottom:16px}label{font-weight:bold;display:block;margin-top:14px}input,select,textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #bbb;border-radius:8px;box-sizing:border-box;font-size:16px}button{width:100%;padding:15px;margin-top:18px;background:#178a3c;color:#fff;border:0;border-radius:10px;font-size:18px;font-weight:bold}#price{font-size:24px;font-weight:bold;color:#178a3c;margin-top:16px}li{margin:8px 0}.pay{background:#eaf7ee;padding:14px;border-radius:10px;font-size:17px;line-height:1.6}</style></head>
+<body><header><h1>Green Pasture Cleaning Services</h1><p>Clean homes, offices and yards in Port Moresby</p></header>
 <main><div class="card"><h2>Our Prices</h2><ul>
 <li>House Cleaning - K1,500</li>
 <li>Office Cleaning - K2,500</li>
@@ -12,7 +12,11 @@
 <li>Move In / Move Out - K2,500</li></ul></div>
 <div class="card"><h2>Payment</h2>
 <p>💳 <b>50% deposit to confirm your booking</b></p>
-<p>Pay via <b>BSP Bank Transfer</b>. Account details will be sent on WhatsApp after you book.</p>
+<div class="pay">
+<b>Bank:</b> BSP - Boroko Branch<br>
+<b>Account Name:</b> Green Pasture Cleaning Services<br>
+<b>Account Number:</b> 0000206884
+</div>
 <p>Balance paid after the job is done. Please send payment screenshot on WhatsApp.</p></div>
 <div class="card"><h2>Book a Service</h2>
 <label>Your Name</label><input id="name" placeholder="Full name">
@@ -33,6 +37,6 @@
 <script>
 function total(){return document.getElementById('service').value*document.getElementById('qty').value;}
 function showPrice(){let t=total();document.getElementById('price').innerHTML='Total: K'+t.toLocaleString()+'<br><span style="font-size:16px;color:#333">50% Deposit: K'+(t/2).toLocaleString()+'</span>';}
-function book(){let s=document.getElementById('service');let t=total();let text='Hello GPasture Cleaning, I want to book: '+s.options[s.selectedIndex].text+' x'+document.getElementById('qty').value+'. Name: '+document.getElementById('name').value+'. Phone: '+document.getElementById('phone').value+'. Date: '+document.getElementById('date').value+'. Location: '+document.getElementById('notes').value+'. Total: K'+t.toLocaleString()+'. 50% Deposit: K'+(t/2).toLocaleString()+'. Please send BSP payment details.';window.open('https://wa.me/67573234108?text='+encodeURIComponent(text));}
+function book(){let s=document.getElementById('service');let t=total();let text='Hello Green Pasture Cleaning Services, I want to book: '+s.options[s.selectedIndex].text+' x'+document.getElementById('qty').value+'. Name: '+document.getElementById('name').value+'. Phone: '+document.getElementById('phone').value+'. Date: '+document.getElementById('date').value+'. Location: '+document.getElementById('notes').value+'. Total: K'+t.toLocaleString()+'. 50% Deposit: K'+(t/2).toLocaleString();window.open('https://wa.me/67573234108?text='+encodeURIComponent(text));}
 showPrice();
 </script></body></html>
