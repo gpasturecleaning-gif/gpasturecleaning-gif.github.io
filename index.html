@@ -1,1 +1,33 @@
-<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Green Pasture Cleaning</title><style>body{font-family:Arial;background:#eaf7ee;padding:20px}.box{background:#fff;padding:20px;border-radius:16px;max-width:420px;margin:auto}input,button{width:100%;padding:14px;margin:8px 0;border-radius:10px;border:1px solid #ccc;font-size:16px;box-sizing:border-box}button{background:#16a34a;color:#fff;border:0;font-weight:bold}</style></head><body><div class="box"><h2>🌿 Green Pasture Cleaning Services</h2><p>House Cleaning - <b>K1,500</b><br>All of Port Moresby</p><input id="name" placeholder="Your name"><input id="phone" placeholder="Your phone number"><input id="area" placeholder="Area e.g. Waigani, Gerehu, Boroko"><input id="date" type="date"><button onclick="book()">Book Now</button><p id="msg"></p></div><script>async function book(){const data={customer_name:name.value,phone:phone.value,service:'House Cleaning',area:area.value,booking_date:date.value,price:1500};await fetch('https://cjkrntdwkahfraldgtqi.supabase.co/rest/v1/bookings',{method:'POST',headers:{'apikey':'sb_publishable_MVV6tJtkprq_BRjjZLhf_g_TruHghTb','Authorization':'Bearer sb_publishable_MVV6tJtkprq_BRjjZLhf_g_TruHghTb','Content-Type':'application/json'},body:JSON.stringify(data)});msg.innerText='Booking saved! Opening WhatsApp...';location.href='https://wa.me/67573234108?text='+encodeURIComponent('Hello Green Pasture, I want House Cleaning K1,500. Name: '+data.customer_name+', Phone: '+data.phone+', Area: '+data.area+', Date: '+data.booking_date);}</script></body></html>
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPasture Cleaning</title>
+<style>body{font-family:Arial;margin:0;background:#f4fbf4;color:#123}header{background:#178a3c;color:#fff;padding:28px 18px;text-align:center}main{max-width:520px;margin:auto;padding:18px}.card{background:#fff;padding:18px;border-radius:14px;box-shadow:0 2px 10px #0002}label{font-weight:bold;display:block;margin-top:14px}input,select,textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #bbb;border-radius:8px;box-sizing:border-box;font-size:16px}button{width:100%;padding:15px;margin-top:18px;background:#178a3c;color:#fff;border:0;border-radius:10px;font-size:18px;font-weight:bold}#price{font-size:24px;font-weight:bold;color:#178a3c;margin-top:16px}li{margin:8px 0}</style></head>
+<body><header><h1>GPasture Cleaning</h1><p>Clean homes, offices and yards in Port Moresby</p></header>
+<main><div class="card"><h2>Our Prices</h2><ul>
+<li>House Cleaning - K1,500</li>
+<li>Office Cleaning - K2,500</li>
+<li>Yard Cleaning / Grass Cutting - K1,200</li>
+<li>Waste Removal - K700 per car load</li>
+<li>Deep Cleaning - K1,700</li>
+<li>Move In / Move Out - K2,500</li></ul>
+<h2>Book a Service</h2>
+<label>Your Name</label><input id="name" placeholder="Full name">
+<label>Phone Number</label><input id="phone" placeholder="Phone number">
+<label>Service</label><select id="service" onchange="showPrice()">
+<option value="1500">House Cleaning - K1,500</option>
+<option value="2500">Office Cleaning - K2,500</option>
+<option value="1200">Yard Cleaning / Grass Cutting - K1,200</option>
+<option value="700">Waste Removal - K700 per car load</option>
+<option value="1700">Deep Cleaning - K1,700</option>
+<option value="2500">Move In / Move Out - K2,500</option></select>
+<label>Quantity / Car Loads</label><input id="qty" type="number" value="1" min="1" oninput="showPrice()">
+<label>Date</label><input id="date" type="date">
+<label>Location / Notes</label><textarea id="notes" placeholder="Your area in Port Moresby"></textarea>
+<div id="price">Total: K1,500</div>
+<button onclick="book()">Book Now</button>
+<p id="msg"></p></div></main>
+<script>
+function showPrice(){let t=document.getElementById('service').value*document.getElementById('qty').value;document.getElementById('price').innerText='Total: K'+t.toLocaleString();}
+function book(){let s=document.getElementById('service');let text='Hello GPasture Cleaning, I want to book: '+s.options[s.selectedIndex].text+' x'+document.getElementById('qty').value+'. Name: '+document.getElementById('name').value+'. Phone: '+document.getElementById('phone').value+'. Date: '+document.getElementById('date').value+'. Location: '+document.getElementById('notes').value+'. '+document.getElementById('price').innerText;document.getElementById('msg').innerText=text;}
+showPrice();
+</script></body></html>
