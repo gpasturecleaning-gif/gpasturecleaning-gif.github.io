@@ -24,10 +24,10 @@
 <label>Date</label><input id="date" type="date">
 <label>Location / Notes</label><textarea id="notes" placeholder="Your area in Port Moresby"></textarea>
 <div id="price">Total: K1,500</div>
-<button onclick="book()">Book Now</button>
-<p id="msg"></p></div></main>
+<button onclick="book()">Book on WhatsApp</button>
+</div></main>
 <script>
 function showPrice(){let t=document.getElementById('service').value*document.getElementById('qty').value;document.getElementById('price').innerText='Total: K'+t.toLocaleString();}
-function book(){let s=document.getElementById('service');let text='Hello GPasture Cleaning, I want to book: '+s.options[s.selectedIndex].text+' x'+document.getElementById('qty').value+'. Name: '+document.getElementById('name').value+'. Phone: '+document.getElementById('phone').value+'. Date: '+document.getElementById('date').value+'. Location: '+document.getElementById('notes').value+'. '+document.getElementById('price').innerText;document.getElementById('msg').innerText=text;}
+function book(){let s=document.getElementById('service');let text='Hello GPasture Cleaning, I want to book: '+s.options[s.selectedIndex].text+' x'+document.getElementById('qty').value+'. Name: '+document.getElementById('name').value+'. Phone: '+document.getElementById('phone').value+'. Date: '+document.getElementById('date').value+'. Location: '+document.getElementById('notes').value+'. '+document.getElementById('price').innerText;window.open('https://wa.me/67573234108?text='+encodeURIComponent(text));}
 showPrice();
 </script></body></html>
