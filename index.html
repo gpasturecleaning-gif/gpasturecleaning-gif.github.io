@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Green Pasture Cleaning Services</title>
-<style>body{font-family:Arial;margin:0;background:#f4fbf4;color:#123}header{background:#178a3c;color:#fff;padding:24px 18px;text-align:center}header img{width:92%;max-width:420px;background:#fff;border-radius:16px;padding:8px;box-sizing:border-box}header p{line-height:1.5;max-width:480px;margin:12px auto}main{max-width:520px;margin:auto;padding:18px}.card{background:#fff;padding:18px;border-radius:14px;box-shadow:0 2px 10px #0002;margin-bottom:16px}label{font-weight:bold;display:block;margin-top:14px}input,select,textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #bbb;border-radius:8px;box-sizing:border-box;font-size:16px}button{width:100%;padding:15px;margin-top:18px;background:#178a3c;color:#fff;border:0;border-radius:10px;font-size:18px;font-weight:bold}#price{font-size:24px;font-weight:bold;color:#178a3c;margin-top:16px}li{margin:8px 0}.pay{background:#eaf7ee;padding:14px;border-radius:10px;font-size:17px;line-height:1.6}h3{color:#178a3c;margin-top:22px}</style></head>
+<style>body{font-family:Arial;margin:0;background:#f4fbf4;color:#123}header{background:#178a3c;color:#fff;padding:22px 18px;text-align:center}header img{width:100%;max-width:420px;border-radius:14px;background:#fff}header p{line-height:1.5;max-width:480px;margin:10px auto}main{max-width:520px;margin:auto;padding:18px}.card{background:#fff;padding:18px;border-radius:14px;box-shadow:0 2px 10px #0002;margin-bottom:16px}label{font-weight:bold;display:block;margin-top:14px}input,select,textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #bbb;border-radius:8px;box-sizing:border-box;font-size:16px}button{width:100%;padding:15px;margin-top:18px;background:#178a3c;color:#fff;border:0;border-radius:10px;font-size:18px;font-weight:bold}li{margin:8px 0}.pay{background:#eaf7ee;padding:14px;border-radius:10px;font-size:17px;line-height:1.6}h3{color:#178a3c;margin-top:22px}.quote{background:#fff8e1;padding:14px;border-radius:10px;font-weight:bold;text-align:center}</style></head>
 <body><header>
 <img src="IMG-20261215-WA0136.webp" alt="Green Pasture Cleaning Services Logo">
 <h1>Green Pasture Cleaning Services</h1>
 <p>Green Pasture Cleaning Services provides reliable, affordable, and professional cleaning, maintenance, and waste management solutions for residential, commercial, industrial, and government clients.</p>
 <p><b>We Clean, We Care, We Deliver!</b></p></header>
 <main>
-<div class="card"><h2>Our Services</h2>
+<div class="card"><div class="quote">📋 We will inspect first, then give you a quotation.</div>
+<h2>Our Services</h2>
 <h3>1. General Cleaning Services</h3><ul><li>Office cleaning</li><li>Commercial building cleaning</li><li>Industrial cleaning</li><li>Residential and house cleaning</li><li>Event and venue cleaning</li><li>Deep cleaning</li></ul>
 <h3>2. Waste Management & Rubbish Removal</h3><ul><li>Residential rubbish removal</li><li>Commercial waste collection</li><li>Industrial waste removal</li><li>General waste disposal</li><li>Property rubbish clean-up</li></ul>
 <h3>3. Yard Maintenance & Landscaping</h3><ul><li>Grass cutting and lawn maintenance</li><li>Brush cutting</li><li>Garden maintenance</li><li>Flower-bed weeding</li><li>Tree cutting and removal</li><li>General yard cleaning</li></ul>
@@ -17,20 +18,20 @@
 <h3>Our Commitment</h3><p>At Green Pasture Cleaning Services, we are committed to delivering quality workmanship, dependable service, affordable pricing, and customer satisfaction.</p>
 <p><b>Our Motto: We Clean, We Care, We Deliver!</b></p>
 <p>📞 Contact: 73234108<br>📧 Email: gpasturecleaning@gmail.com</p></div>
-<div class="card"><h2>Our Prices</h2><ul><li>House Cleaning - K1,500</li><li>Office Cleaning - K2,500</li><li>Yard Cleaning / Grass Cutting - K1,200</li><li>Waste Removal - K700 per car load</li><li>Deep Cleaning - K1,700</li><li>Move In / Move Out - K2,500</li></ul><p>Other services: Ask us on WhatsApp for a quote.</p></div>
-<div class="card"><h2>Payment</h2><p>💳 <b>50% deposit to confirm your booking</b></p><div class="pay"><b>Bank:</b> BSP - Boroko Branch<br><b>Account Name:</b> Green Pasture Cleaning Services<br><b>Account Number:</b> 0000206884</div><p>Balance paid after the job is done. Please send payment screenshot on WhatsApp.</p></div>
-<div class="card"><h2>Book a Service</h2>
+<div class="card"><h2>Quotation & Payment</h2>
+<p>We inspect the site first, then we give you a quotation.</p>
+<p>💳 <b>50% deposit to confirm your booking after quotation</b></p>
+<div class="pay"><b>Bank:</b> BSP - Boroko Branch<br><b>Account Name:</b> Green Pasture Cleaning Services<br><b>Account Number:</b> 0000206884</div>
+<p>Balance paid after the job is done. Please send payment screenshot on WhatsApp.</p></div>
+<div class="card"><h2>Book an Inspection</h2>
 <label>Your Name</label><input id="name" placeholder="Full name">
 <label>Phone Number</label><input id="phone" placeholder="Phone number">
-<label>Service</label><select id="service" onchange="showPrice()"><option value="1500">House Cleaning - K1,500</option><option value="2500">Office Cleaning - K2,500</option><option value="1200">Yard Cleaning / Grass Cutting - K1,200</option><option value="700">Waste Removal - K700 per car load</option><option value="1700">Deep Cleaning - K1,700</option><option value="2500">Move In / Move Out - K2,500</option></select>
-<label>Quantity / Car Loads</label><input id="qty" type="number" value="1" min="1" oninput="showPrice()">
-<label>Date</label><input id="date" type="date">
+<label>Service You Need</label><select id="service">
+<option>Office cleaning</option><option>Commercial building cleaning</option><option>Industrial cleaning</option><option>Residential and house cleaning</option><option>Event and venue cleaning</option><option>Deep cleaning</option><option>Residential rubbish removal</option><option>Commercial waste collection</option><option>Industrial waste removal</option><option>General waste disposal</option><option>Property rubbish clean-up</option><option>Grass cutting and lawn maintenance</option><option>Brush cutting</option><option>Garden maintenance</option><option>Flower-bed weeding</option><option>Tree cutting and removal</option><option>General yard cleaning</option><option>Drainage cleaning</option><option>Vessel and marine cleaning</option><option>Post-construction cleaning</option><option>Move-in and move-out cleaning</option><option>Termite treatment</option><option>Bedbug treatment</option><option>General pest treatment</option></select>
+<label>Inspection Date</label><input id="date" type="date">
 <label>Location / Notes</label><textarea id="notes" placeholder="Your area in Port Moresby"></textarea>
-<div id="price"></div><button onclick="book()">Book on WhatsApp</button></div>
+<button onclick="book()">Book Inspection on WhatsApp</button></div>
 </main>
 <script>
-function total(){return document.getElementById('service').value*document.getElementById('qty').value;}
-function showPrice(){let t=total();document.getElementById('price').innerHTML='Total: K'+t.toLocaleString()+'<br><span style="font-size:16px;color:#333">50% Deposit: K'+(t/2).toLocaleString()+'</span>';}
-function book(){let s=document.getElementById('service');let t=total();let text='Hello Green Pasture Cleaning Services, I want to book: '+s.options[s.selectedIndex].text+' x'+document.getElementById('qty').value+'. Name: '+document.getElementById('name').value+'. Phone: '+document.getElementById('phone').value+'. Date: '+document.getElementById('date').value+'. Location: '+document.getElementById('notes').value+'. Total: K'+t.toLocaleString()+'. 50% Deposit: K'+(t/2).toLocaleString();window.open('https://wa.me/67573234108?text='+encodeURIComponent(text));}
-showPrice();
+function book(){let text='Hello Green Pasture Cleaning Services, I want an inspection and quotation. Service: '+document.getElementById('service').value+'. Name: '+document.getElementById('name').value+'. Phone: '+document.getElementById('phone').value+'. Date: '+document.getElementById('date').value+'. Location: '+document.getElementById('notes').value;window.open('https://wa.me/67573234108?text='+encodeURIComponent(text));}
 </script></body></html>
